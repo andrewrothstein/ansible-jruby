@@ -1,6 +1,6 @@
 ---
-jruby_mirror: https://s3.amazonaws.com/jruby.org/downloads
-jruby_ver: '10.0.0.0'
+jruby_mirror: https://repo1.maven.org/maven2/org/jruby/jruby-dist
+jruby_ver: '10.1.3.0'
 jruby_install_parent_dir: /usr/local
 
 jruby_checksums:
@@ -76,3 +76,27 @@ jruby_checksums:
   '9.4.11.0': sha256:cf4067bdc3a6ab518c786588e2486adc047b9cea0b96a43218b03ac651d26e11
   # https://s3.amazonaws.com/jruby.org/downloads/10.0.0.0/jruby-bin-10.0.0.0.tar.gz.sha256
   '10.0.0.0': sha256:427d9827ed23fe6b4d11fe61665c75dd7476ba36a0438376eb310ce2a8d24733
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.0.1/jruby-dist-10.0.0.1-bin.tar.gz.sha256
+  '10.0.0.1': sha256:0ba34ac5dfec7c22659b14db668a06284db7fc1c820c49c04b92271a6636bafb
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.1.0/jruby-dist-10.0.1.0-bin.tar.gz.sha256
+  '10.0.1.0': sha256:22174ed408aa19340fc3c609b67f5a83374539ecc50053153d60f6e1f81faa9d
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.2.0/jruby-dist-10.0.2.0-bin.tar.gz.sha256
+  '10.0.2.0': sha256:b8a026f38aa98461a04ed0aa0b20891ce257ecbe53e124719ce9ee5b804525f1
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.3.0/jruby-dist-10.0.3.0-bin.tar.gz.sha256
+  '10.0.3.0': sha256:0edb5b02c3f482205d1cf8358f38e31d9e4c6d93a210039224750c72501e4717
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.4.0/jruby-dist-10.0.4.0-bin.tar.gz.sha256
+  '10.0.4.0': sha256:d0260ebc753a5e9ae49be1eec0e4eec907aaf2b7184faaafc879b0ec3253ca24
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.5.0/jruby-dist-10.0.5.0-bin.tar.gz.sha256
+  '10.0.5.0': sha256:6b3aa0340bd60a2b131e12490bb498c45359d9c91e477f5760c3aa18e37d1988
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.6.0/jruby-dist-10.0.6.0-bin.tar.gz.sha256
+  '10.0.6.0': sha256:58c0d10b8a6b0b74a6119109f094ce073a6a6e813c7368c3876d71967e3a877f
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.7.0/jruby-dist-10.0.7.0-bin.tar.gz.sha256
+  '10.0.7.0': sha256:a5cbec1a3b854d92a64ce3be58d638daff26e6ce8ee80104c840a1f5bd895a4e
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.0.8.0/jruby-dist-10.0.8.0-bin.tar.gz.sha256
+  '10.0.8.0': sha256:e33cd86d198d695bd67dc867daf4c31bced385a9f138a00c47f7c12aa1f4e789
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.1.0.0/jruby-dist-10.1.0.0-bin.tar.gz.sha256
+  '10.1.0.0': sha256:9c14a0ce81f3a312fd98c415986982132e91d36b12cb8d74a3dfdae93fe984ac
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.1.1.0/jruby-dist-10.1.1.0-bin.tar.gz.sha256
+  '10.1.1.0': sha256:1e08bff6a7f0134a4774fba37d8cf88b9dd4a7317bd49fca5af696a327450148
+  # https://repo1.maven.org/maven2/org/jruby/jruby-dist/10.1.3.0/jruby-dist-10.1.3.0-bin.tar.gz.sha256
+  '10.1.3.0': sha256:3d76fe1fce6aa9f56fd7efb1015a9db95a0aa6f95fe9ec868f9e75d9ddc1871c
