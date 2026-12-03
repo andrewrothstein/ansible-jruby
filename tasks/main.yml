@@ -27,6 +27,10 @@
         dest: '{{ jruby_tmp_tgz }}'
         checksum: '{{ jruby_checksum }}'
         mode: '644'
+      register: jruby_download
+      until: jruby_download is succeeded
+      retries: 5
+      delay: 15
     - name: Unarchiving {{ jruby_tmp_tgz }}
       become: true
       become_user: root
